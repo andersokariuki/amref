@@ -1,14 +1,10 @@
 .ad{
-    width: 1000px;
+    width: 820px;
     height: 50px;
     background-color: red;
 }
-.xc{
-    border-color: white;
-    width: 900px;
-}
 .ee{
-    width: 1000px;
+    width: 820px;
     height: 100px;
     background-color: red;
 }
@@ -20,6 +16,17 @@
 }
 .dd{
     background-color: red;
-}.et{
+}
+.et{
     color: black;
+}
+.sd{
+background-color: lightgrey;
+}
+.code{
+    background-color: lightgrey;
+    border-bottom: red;
+    border-top: red;
+    border-right: red;
+    border-left: red;
 }
